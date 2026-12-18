@@ -1,0 +1,52 @@
+DComEasy Proprietary Product License Notice
+
+Copyright (c) 2026 Todayos. All rights reserved.
+
+1. Scope
+
+This notice applies to the portions of the DComEasy source code, executables,
+interface resources and documentation distributed with this notice in which
+Todayos holds the relevant rights (the "Software"). This is a proprietary
+product license notice. Free use is limited to the scope below; no general right to modify or
+distribute the Software is granted.
+
+2. Authorization
+
+Individuals and organizations may install and run officially released executables
+with authorization enforcement disabled at no charge, including for work, without
+an activation code or trial expiry. This does not grant rights to modify source,
+resell, sublicense or redistribute the Software. Future releases may have
+separately announced terms.
+
+Except for the free use above, applicable law or a separate valid authorization, prior
+written authorization from Todayos is required to use, copy, modify, distribute,
+sublicense or sell the Software, or to create and deliver derivative products
+based on it. The permitted scope of use, authorization term, device or user
+limits, fees and support services are governed by a separately agreed license
+agreement or contract. Beyond the express free-use grant above, this notice does not grant additional
+authorization or constitute a commitment to provide services.
+Obtaining the files or being able to view the source code does not confer rights
+beyond the free-use grant. Rights lawfully granted by the hosting platform's terms are unaffected.
+
+3. Reservation of Rights
+
+All rights not expressly granted are reserved by their respective holders.
+Third-party components must not be represented as original work of the Software's
+rights holder. Copyright and license notices required by law or a valid license
+must not be removed.
+
+4. Third-Party Components
+
+Third-party software, runtimes, libraries, icons and other resources used by or
+bundled with the Software remain the property of their respective rights holders
+and are governed by their respective licenses. This notice does not replace,
+revoke or restrict rights granted by third-party licenses, nor does it grant
+authorization for third-party content for which authorization has not been obtained.
+
+5. Warranty and Liability
+
+Unless otherwise provided in a separately signed agreement or by applicable law,
+the Software is provided "AS IS", without warranties of merchantability, fitness
+for a particular purpose, freedom from errors or continued availability.
+This notice does not exclude or limit liability that cannot be excluded or
+limited under applicable law.
