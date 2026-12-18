@@ -2,6 +2,16 @@
 
 [返回首页](../README.zh-CN.md) · [English](free-trial.en.md)
 
-DComEasy 2.0.2 始终启用离线授权，不要求部署现场联网。未激活时可使用 Free 基础功能；Pro 和企业版功能需要有效的 32 位激活码。首次激活截止日期与使用到期日期独立，永久授权可省略使用到期日期。请从 [Releases](https://github.com/Todayos/DComEasy-Releases/releases/latest) 下载完整安装包。
+从 [Releases](https://github.com/Todayos/DComEasy-Releases/releases/latest) 下载完整安装包。安装和激活均可离线完成。Free 基础版无需激活，无使用期限。
 
-申请或咨询授权：wangzd1618@gmail.com。Pro 申请需提供授权邮箱；企业版申请需提供授权邮箱、公司法定名称和组织机构代码。
+## 使用免费 Pro 激活码
+
+1. 从[免费 Pro 激活码表](../README.zh-CN.md#免费-pro-激活码)右栏复制一个 32 位激活码。表中列出了这批码的首次激活和使用截止日。
+2. 打开 **授权**，在任意一格粘贴完整激活码。程序会自动分成 8 组，每组 4 位。带短横线的码可直接粘贴，手动输入时无需键入短横线。
+3. 点击 **激活**，核对授权编号和有效期。遇到格式或到期提示时，参阅[离线激活指南](usage.md#离线激活)。
+
+## 授权期限和申请
+
+首次激活截止日当天仍可在新设备上激活。已激活设备在使用到期日当天仍可使用，次日零点起失效。日期以设备本地时间为准。永久授权没有使用到期日。
+
+如需单独申请授权，请联系 [wangzd1618@gmail.com](mailto:wangzd1618@gmail.com)。Pro 需提供授权邮箱，企业版还需提供公司法定名称和组织机构代码。

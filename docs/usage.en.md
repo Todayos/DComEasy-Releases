@@ -12,9 +12,21 @@ The Desktop shortcut is created on the all-users Desktop. Uninstall removes it o
 
 The interface supports Simplified Chinese and English. The initial selection follows the Windows interface language. You can change it in the sidebar, and the application remembers your choice. Switching languages does not clear inputs or unapplied changes, or repeat diagnosis or connection testing.
 
-The license page and startup expiry reminder display the deadline date only (`yyyy-MM-dd`). Actual expiration checks retain their original time precision.
+After [offline activation](#offline-activation), the License page and startup reminder show the last valid local date (`yyyy-MM-dd`) on the device.
 
 Drag the title or blank area at the top of the window to move it. The top-right controls minimize, maximize/restore, or close the window. Inputs, buttons, and tables are not drag regions and retain their editing, clicking, and text-selection behavior.
+
+## Offline activation
+
+Free features need no code. You can activate Pro or Enterprise without an internet connection.
+
+1. Copy one full 32-character code from the right column of the [free Pro codes table](../README.md#complimentary-pro-activation-codes) or use the code you received separately. The license ID in the left column is for reference.
+2. Open **License** and press `Ctrl+V` in any box. The app fills eight boxes with four characters each. It ignores hyphens when pasting. If you type the code, enter just the letters and digits.
+3. Select **Activate** and check the edition, license ID, and expiry date under **Current license**. Repeat these steps to replace a code.
+
+The first-activation deadline applies only to new devices. An activated device can use the license through the end of its expiry date. It expires at the start of the next day in the device’s local time. Permanent licenses have no usage expiry date.
+
+If the app reports an invalid format, copy a single code again and check that all eight boxes are full. If it reports an expired code, check the device date and the license dates. Replace an expired code with a valid one.
 
 ## Configuration diagnosis
 
@@ -216,7 +228,7 @@ When closing the window, you can choose to minimize or exit and remember that ch
 
 ## Release files and licensing
 
-The installed program directory contains `DComEasy.exe`, `DComEasy.OpcRuntime.*.msi`, OPC Automation DLLs, and runtime dependencies. Launch the installed version from the Start menu; do not move or copy only its EXE. Uninstalling DComEasy leaves license state, ProgramData logs and backups, per-user connection history, and separately installed OPC Core Components in place.
+The installed program directory contains `DComEasy.exe`, `DComEasy.OpcRuntime.*.msi`, OPC Automation DLLs, and runtime dependencies. Launch the installed version from the Start menu; do not move or copy only its EXE. Uninstalling DComEasy keeps activation and user data by default. If you clear the option to keep that data, you will need a valid code within its first-activation period to activate again after reinstalling. Separately installed OPC Core Components remain in place.
 
 The client always enforces offline licensing. An unactivated installation uses the Free edition; activation codes enable the features assigned to Pro or Enterprise. Deployment sites do not need internet access, and the License page shows the edition, license ID, and usage period.
 

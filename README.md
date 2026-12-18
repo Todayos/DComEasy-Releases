@@ -53,17 +53,19 @@ The client always uses offline licensing and does not require a website or an in
 | Pro | 32-character Pro activation code | All features, with watermark-free PDF and HTML reports |
 | Enterprise | 32-character Enterprise activation code | Currently the same as Pro, but backed by a separate entitlement set for future differentiation |
 
-An activation code contains eight groups of four characters and carries the edition, a unique license ID, a first-activation deadline, an optional usage expiry date, and an application-identity digest. The first-activation deadline restricts only activation on new devices; an activated device continues to use the separate usage-expiry rule.
+Each 32-character code records the edition, a unique license ID, a digest of the application details, and the license dates. The first-activation deadline applies to new devices. Once activated, a device follows the license expiry date. Permanent licenses have no usage expiry date.
 
 ### Complimentary Pro activation codes
 
-These three codes are free to use. Both the first-activation deadline and usage expiry date are **2026-12-31**.
+Choose any one of the three free Pro codes below. You can activate and use it through **2027-02-28**, inclusive, in the device’s local time. All three codes expire at midnight as March 1 begins. Free features remain available.
+
+Copy the **32-character activation code** from the right column. On the **License** page, paste it into any box. Check that all eight boxes contain four characters each, then select **Activate**. Hyphens separate the groups on screen. You can paste a code with or without them.
 
 | License ID | Activation code |
 |---|---|
-| PRO-0000001569 | `444Z-R2FW-0000-C89X-PKHP-CS53-SPVC-AZPB` |
-| PRO-0000001570 | `444Z-R2FW-0000-C8HX-PKHP-CS5E-N5J3-WRAR` |
-| PRO-0000001571 | `444Z-R2FW-0000-C8SX-PKHP-CS0H-PFFT-90ZP` |
+| PRO-0000001572 | `4453E2HQ0000C92KNHW375HGE65N6877` |
+| PRO-0000001573 | `4453E2HQ0000C9AKNHW375MEBMQW8TK7` |
+| PRO-0000001574 | `4453E2HQ0000C9JKNHW375H823SY3KHR` |
 
 ## Requirements
 
