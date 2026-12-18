@@ -12,11 +12,26 @@ distribute the Software is granted.
 
 2. Authorization
 
-Individuals and organizations may install and run officially released executables
-with authorization enforcement disabled at no charge, including for work, without
-an activation code or trial expiry. This does not grant rights to modify source,
-resell, sublicense or redistribute the Software. Future releases may have
-separately announced terms.
+Current official DComEasy executables released by Todayos use offline licensing.
+Individuals and organizations may install and run the Software and use the
+features of the Free edition at no charge, including for work and commercial
+purposes. The Free edition requires no activation code and has no trial period.
+
+Pro and Enterprise features require a valid license for the corresponding
+edition and offline activation on the device using an activation code. The
+License page in the Software shows which features each edition includes.
+
+The initial activation deadline applies only to the first activation on each
+device. It does not shorten the usage period on an already activated device.
+If a license has a usage expiration date, access to the corresponding advanced
+features ends when the license expires. Free features remain available.
+A license with no usage expiration date has no fixed term of use.
+
+The free-use permission above does not grant rights to modify the source code
+or to resell, sublicense or redistribute the Software. For earlier official
+Todayos releases with license enforcement disabled, the accompanying license
+notice defines the scope of free use. Future releases may have separately
+announced terms.
 
 Except for the free use above, applicable law or a separate valid authorization, prior
 written authorization from Todayos is required to use, copy, modify, distribute,
