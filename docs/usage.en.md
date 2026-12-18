@@ -44,7 +44,30 @@ Enter a local OPC username and password on **Configuration**. The visibility but
 
 Changing either credential clears the previous validation result. Validation runs automatically after input is complete. Unchanged inputs are not retried repeatedly, avoiding excessive Windows logon attempts. An existing account, incorrect password, or disabled account leaves **Create user** visible but disabled. Validation does not overlap with another operation. Right-click the status text to view or copy the full diagnostic.
 
-Accounts created by an older DComEasy release may be subject to the Windows maximum password age. After upgrading, open PowerShell as administrator in the DComEasy installation directory. Run `powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\tools\Repair-DComEasyOpcUser.ps1 -UserName <account>` to inspect the account, then add `-Apply` to repair it once. The script accepts only local accounts marked as created by DComEasy. It preserves the account and password, then checks the SID, password change time, and expiry state. Click the status icon to validate again afterward. Have an administrator inspect other accounts in Windows user management.
+### FAQ
+
+#### Q Why has the OPC password expired if the account never expires?
+
+**A** Windows tracks account and password expiration separately. DComEasy now sets passwords for new local OPC users to never expire. Upgrading leaves existing accounts unchanged. The message `user.must-change-password` can also mean that Windows requires a password change at next sign-in. In that case, follow your administrator’s instructions to change the password, then update the credentials in DComEasy.
+
+#### Q How do I keep the account and its DCOM permissions?
+
+**A** Use the included script to keep the account and its existing permissions.
+
+1. Open PowerShell as administrator in the DComEasy installation folder. Replace `opc_demo` with the local username and run this read-only check.
+
+   ```powershell
+   powershell.exe -NoProfile -ExecutionPolicy RemoteSigned -File .\tools\Repair-DComEasyOpcUser.ps1 -UserName "opc_demo"
+   ```
+
+2. Confirm that an older DComEasy release created the account, the password reached its maximum age, and local policy allows passwords to never expire. Append `-Apply` to the same command and run it again. The script sets the password to never expire, preserves the password and security identifier (SID), and verifies the SID, password change time, and expiration status.
+3. In **Configuration**, click the status icon beside the credentials to validate again. If the DComEasy creation marker is missing or the password still appears expired, ask an administrator to check the Windows account and password policy.
+
+#### Q Can I delete the account and recreate it with the same name?
+
+**A** Yes. Deletion is permanent, and Windows assigns a new SID even when you reuse the name. Keep the original account if DCOM or file permissions depend on its SID.
+
+First confirm that you can grant access again and that Pro or Enterprise is active. In **Configuration → Manage user**, select **Delete local account…** and verify the username and SID before confirming. Once DComEasy confirms the account is missing, enter a new password and choose **Create user**. Check DCOM permissions and file access, restore any missing grants, and test the connection.
 
 ## Apply configuration
 
