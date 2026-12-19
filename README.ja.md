@@ -92,6 +92,8 @@ SHA-256 チェックサムを公開しても、ソースコード、ライセン
 
 ## 不具合報告・機能の提案
 
+[既知の問題 · 同じ PC 上の Matrikon でノードの参照時や再接続時に `0x800703FA` が発生する場合（英語）](docs/known-issues/opc-da-local-0x800703fa.en.md)
+
 新しい Issue を作成する前に、[既存の Issue](https://github.com/Todayos/DComEasy-Releases/issues) を検索してください。同じ内容が見つからない場合は、次のテンプレートを使用してください。
 
 - [不具合を報告する](https://github.com/Todayos/DComEasy-Releases/issues/new?template=bug_report.yml)

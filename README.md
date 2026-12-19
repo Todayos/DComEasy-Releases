@@ -92,6 +92,8 @@ See the [user guide](docs/usage.en.md) for detailed instructions.
 
 ## Feedback
 
+[Known issue · `0x800703FA` when browsing or reconnecting to Matrikon on the same PC](docs/known-issues/opc-da-local-0x800703fa.en.md)
+
 Search the [existing issues](https://github.com/Todayos/DComEasy-Releases/issues) before opening a new one. If no matching issue exists, use one of the templates:
 
 - [Report a bug](https://github.com/Todayos/DComEasy-Releases/issues/new?template=bug_report.yml)

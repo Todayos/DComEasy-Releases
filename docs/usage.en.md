@@ -142,6 +142,8 @@ Each test automatically saves its connection parameters, test user, time, and de
 
 ### Browsing and monitoring
 
+If Matrikon runs on the same PC and the tree fails to load after a successful connection, see [troubleshooting `0x800703FA` when browsing or reconnecting](known-issues/opc-da-local-0x800703fa.en.md).
+
 A successful connection loads only the first tree level on the left. Expand a folder to query its children. The right-hand monitoring list starts empty. Right-click a point and choose **Add to monitoring**; duplicate ItemIDs are ignored. A folder's context menu adds only its already loaded descendant points, without recursively browsing unopened folders.
 
 The full ItemID query remains available at the top: enter an exact ItemID and press Enter to read it directly and add the point to monitoring, where failed reads are also shown. The current interface does not show a separate **Query ItemID** button. Typing also filters the loaded tree without filtering the monitoring list. **Refresh tree** beside the search field and the refresh icon on the right of the node heading reload the first level while preserving monitored points, values and intervals.

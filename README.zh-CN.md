@@ -102,6 +102,8 @@ DComEasy 是面向工业现场部署、调试和维护的 Windows OPC DA / DCOM 
 
 ## 问题反馈
 
+[已知问题 · 同机测试 Matrikon 时，浏览节点或重连报错 `0x800703FA`](docs/known-issues/opc-da-local-0x800703fa.md)
+
 提交问题前请先搜索[现有 Issues](https://github.com/Todayos/DComEasy-Releases/issues)。如果没有相同问题，请使用对应模板提交：
 
 - [报告问题](https://github.com/Todayos/DComEasy-Releases/issues/new?template=bug_report.yml)
