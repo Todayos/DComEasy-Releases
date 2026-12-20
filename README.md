@@ -20,11 +20,24 @@ DComEasy is a Windows OPC DA / DCOM configuration and diagnostic tool for indust
 
 **Using two PCs?** Enter the server’s IP on the client to test the connection and read tags. Check the OPC service, DCOM permissions and inbound rules on the server. [See which address to use on each PC](docs/client-server.en.md).
 
-> [!TIP]
-> **Fully offline**: DComEasy installation, licensing, and all local features work without an internet connection.
-
 > [!IMPORTANT]
 > DComEasy is proprietary software. This repository hosts official releases, user documentation, and issue tracking. It does not contain the product source code. By downloading or using the software, you agree to the license terms included with the release package.
+
+## Security, privacy, and offline use
+
+> **Developer statement for DComEasy 2.1.1**
+>
+> We have not added any backdoors or hidden administrator accounts to DComEasy. The application gives us no way to control your PC remotely. The application contains no advertising, user tracking, or telemetry. It does not automatically send us OPC credentials, device information, system settings, logs, or collected data.
+
+| Question | Answer |
+| --- | --- |
+| Can I use DComEasy without internet access? | Yes. The full installer includes the required runtime. Installation, license checks, and all local features work offline. The Free edition needs no activation. Pro and Enterprise validate activation codes on the PC. |
+| When does the client use the network? | Checking a remote host, discovering remote OPC servers, testing a remote connection, and monitoring remote tags require access to the target device. You can run all of these checks on a LAN isolated from the internet. |
+| Why does DComEasy need administrator privileges? | Installation and the main application require elevation. DComEasy reads protected system settings and asks for confirmation before applying repairs, changing DCOM permissions, or saving local firewall rules. **Start diagnosis** leaves those settings unchanged. |
+| Where is the OPC password stored? | DComEasy saves validated credentials in Windows Credential Manager on this PC. To remove them, select **Configuration → Manage user → Clear credentials**. Connection history excludes passwords. |
+| What data should I protect? | DComEasy stores license status, connection history, and logs locally and exports reports to the location you select. Encrypted `.dc` templates contain usernames and passwords. Keep these files private and redact sensitive details from logs, reports, and screenshots before sharing. |
+
+To check offline operation, keep the client and OPC server on an isolated test LAN without internet access and read a tag you know the client can access. [See the verification steps and how to report a security concern](SECURITY.md#english).
 
 ## See it in action
 
@@ -91,11 +104,15 @@ To install a newer release, close DComEasy and run the newer installer as an adm
 
 Use installers published through this repository's GitHub Releases. Do not download installers from unknown sources or copy only the application executable from an installation directory.
 
+The 2.1.1 installer is unsigned. Use the SHA-256 in the [release notes](RELEASE_NOTES-v2.1.1.en.md) to check file integrity. The hash alone cannot verify the publisher’s identity.
+
 Open PowerShell in the download folder and run `Get-FileHash .\DComEasy-Setup-v2.1.1.exe -Algorithm SHA256`. If the result differs from the release page, do not run the installer.
 
 See the [user guide](docs/usage.en.md) for detailed instructions.
 
 ## Feedback
+
+If you suspect a vulnerability, unexpected outbound traffic, or an unapproved configuration change, [report it privately](SECURITY.md#english). Keep the details out of public issues.
 
 [Known issue · `0x800703FA` when browsing or reconnecting to Matrikon on the same PC](docs/known-issues/opc-da-local-0x800703fa.en.md)
 
