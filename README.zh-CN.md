@@ -7,12 +7,18 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Todayos/DComEasy-Releases/releases/latest"><strong>下载最新版本</strong></a>
-  · <a href="docs/usage.md">使用指南</a>
+  <a href="https://github.com/Todayos/DComEasy-Releases/releases/download/v2.1.1/DComEasy-Setup-v2.1.1.exe"><strong>下载 v2.1.1 离线安装包</strong></a>
+  · <a href="RELEASE_NOTES-v2.1.1.md">版本说明</a>
+  <br>
+  <a href="docs/usage.md">使用指南</a>
+  · <a href="docs/client-server.md">客户端与服务端双机指南</a>
+  · <a href="docs/faq.md">常见问题与示例</a>
   · <a href="https://github.com/Todayos/DComEasy-Releases/issues">问题反馈</a>
 </p>
 
 DComEasy 是面向工业现场部署、调试和维护的 Windows OPC DA / DCOM 配置与诊断工具。它将环境诊断、DCOM 权限配置、OPC DA 连接测试、点位监控、网络检测和诊断报告集中在一个界面中。
+
+**两台电脑怎么配置？** 在客户端填写服务端 IP，测试连接并读取点位。在服务端维护 OPC 服务、DCOM 权限和入站规则。[查看两端的操作步骤和地址填写方法](docs/client-server.md)。
 
 > [!TIP]
 > **完全离线使用**：DComEasy 的安装、授权及所有本地功能均无需连接互联网。
@@ -22,26 +28,27 @@ DComEasy 是面向工业现场部署、调试和维护的 Windows OPC DA / DCOM 
 
 ## 使用效果
 
-从配置诊断开始，查看授权、配置 OPC 用户，测试连接并浏览节点，最后查看多点监测任务和实时趋势。演示使用示例数据，不包含真实账号、激活码或服务器信息。
+演示从配置诊断和环境修复开始，展示如何检查 RPC 通信、测试连接、浏览节点，再查看实时趋势和采样明细。画面使用示例数据。
 
 <p align="center">
-  <img src="assets/quick-start-zh-CN.gif" alt="DComEasy 快速使用演示：诊断、授权、配置、连接、监测任务和趋势" width="960">
+  <img src="assets/quick-start-zh-CN.gif" alt="DComEasy 配置诊断、网络检测、连接测试和采样明细演示" width="960">
 </p>
 
 ## 核心功能
 
-- <img src="assets/icon-diagnosis.svg" width="20" height="20" alt=""> **配置诊断**：查看本机基础配置、运行用户、DCOM 角色权限、OPC 组件及注册状态。
-- <img src="assets/icon-users.svg" width="20" height="20" alt=""> **用户管理**：自动验证 OPC 凭据，并在“用户管理”菜单中创建、删除受管本地账户或清除凭据；已存在用户的密码不会被覆盖或重置。
-- <img src="assets/icon-settings.svg" width="20" height="20" alt=""> **执行配置**：按需调整 DCOM 权限、默认身份验证级别和协议顺序；可独立预览变更，确认后再执行。
-- <img src="assets/icon-settings.svg" width="20" height="20" alt=""> **配置模板**：Pro 与企业版可将配置及用户凭据加密导出为 `.dc`，在另一台电脑导入、复核、预览后执行。
-- <img src="assets/icon-components.svg" width="20" height="20" alt=""> **组件部署**：按需安装或修复 OPC 运行环境，确保 OPCEnum 和自动化组件可用。
-- <img src="assets/icon-connection.svg" width="20" height="20" alt=""> **服务器发现与连接测试**：使用指定 OPC 用户发现本机或目标主机已注册的 OPC DA 服务器，也可手动填写 ProgID / CLSID；失败时先显示原因与处理建议，网络检查、失败阶段、错误码和原始错误保留在连接历史中。
-- <img src="assets/icon-connection.svg" width="20" height="20" alt=""> **节点与监控**：分层展开目录、按完整 ItemID 查询；右键读取一次、设置单点或批量刷新间隔，显示值、质量、时间戳和读取错误；布尔值显示为 `0/1`。
-- <img src="assets/icon-report.svg" width="20" height="20" alt=""> **监测任务**：可先创建空任务，再批量添加点位；手动刷新任务列表可同步磁盘变化。独立打开实时趋势无需启动任务；配置完整阈值规则后启动，按统一周期批量采样并将触发窗口的 PDF 与 CSV 自动归档。
-- <img src="assets/icon-report.svg" width="20" height="20" alt=""> **连接历史**：保存成功与失败记录，重启后回显最近的目标参数；右键回填或删除记录，删除保留滚动位置，历史不保存密码。
-- <img src="assets/icon-settings.svg" width="20" height="20" alt=""> **网络检测**：远程目标仅显示目标连通性；检测本机时额外显示本机监听及防火墙规则。支持批量添加本机 TCP / UDP 入站端口规则。
-- <img src="assets/icon-report.svg" width="20" height="20" alt=""> **诊断报告**：导出 PDF 或 HTML，便于现场交付、问题排查和归档。
-- <img src="assets/icon-language.svg" width="20" height="20" alt=""> **双语界面**：支持简体中文与英文，可在侧栏切换并保留选择。
+- <img src="assets/icon-diagnosis.svg" width="20" height="20" alt=""> **配置诊断** 查看基础配置、运行用户、DCOM 权限和 OPC 组件状态。点击异常项旁的蓝色建议可查看操作步骤。
+- <img src="assets/icon-users.svg" width="20" height="20" alt=""> **用户管理** 验证 OPC 凭据，创建或删除受管本地账户，清除保存的凭据。已有账户的密码不会被重置。
+- <img src="assets/icon-components.svg" width="20" height="20" alt=""> **环境修复** 根据本机诊断结果，逐项选择修复 OPC 组件、启动 OPCEnum、恢复默认协议或注册自动化 DLL。
+- <img src="assets/icon-settings.svg" width="20" height="20" alt=""> **执行配置** 调整身份验证级别、协议顺序和权限，预览本次变更后再确认执行。执行时可查看当前阶段和耗时。
+- <img src="assets/icon-settings.svg" width="20" height="20" alt=""> **配置模板** Pro 和企业版可将配置草稿和用户凭据加密保存为 `.dc` 文件。导入只回填草稿，IP 地址和防火墙规则保持不变。
+- <img src="assets/icon-connection.svg" width="20" height="20" alt=""> **连接测试** 发现 OPC DA 服务器，或输入 ProgID、CLSID。测试可随时取消。成功后直接浏览节点，失败时在当前页查看原因、错误码和建议。
+- <img src="assets/icon-report.svg" width="20" height="20" alt=""> **连接历史** 可追溯成功、失败、超时和取消的记录，回填连接参数或删除记录。历史中不保存密码。
+- <img src="assets/icon-connection.svg" width="20" height="20" alt=""> **节点与监控** 按完整 ItemID 查询，单次读取或批量刷新，查看值、质量和服务器时间戳。刷新节点时保留监控列表。
+- <img src="assets/icon-report.svg" width="20" height="20" alt=""> **监测任务** 在实时趋势中对照采集时间、服务器时间戳和质量码。采样明细每行一轮、每个点位一列，支持复制和导出 CSV。触发事件自动归档 PDF 和完整 CSV。
+- <img src="assets/icon-settings.svg" width="20" height="20" alt=""> **网络检测** 分别检查 Ping、TCP 135 和 RPC。验证 OPC 用户并填写目标服务器后，还可检测 OPCEnum 与 OPC 服务器当前使用的动态端口。检测可单独取消。
+- <img src="assets/icon-settings.svg" width="20" height="20" alt=""> **本机防火墙** 按本机 IP 和客户端 IPv4 地址、范围或 CIDR 网段管理入站规则。OPC 规则自动匹配动态 RPC 端口，自定义规则支持 TCP、UDP 端口和端口段。
+- <img src="assets/icon-report.svg" width="20" height="20" alt=""> **诊断报告** 导出本机诊断结论、状态统计、修复建议和检查明细。免费版提供带水印的 PDF，Pro 和企业版可导出无水印 PDF 或独立 HTML 文件。
+- <img src="assets/icon-language.svg" width="20" height="20" alt=""> **双语界面** 可在侧栏切换简体中文与英文。诊断报告、监测报告和 CSV 表头跟随界面语言。
 
 ## 离线授权
 
@@ -49,7 +56,7 @@ DComEasy 是面向工业现场部署、调试和维护的 Windows OPC DA / DCOM 
 
 | 类型 | 激活要求 | 当前功能范围 |
 |---|---|---|
-| Free | 无激活码，客户端默认状态 | 配置诊断、用户验证、变更预览、OPC 基础连接／浏览／单点读取、网络状态检查、历史与日志；PDF 带 Free 水印 |
+| Free | 无需激活 | 本机诊断、用户验证、变更预览、OPC DA 服务器发现、基本连接与浏览、单次读取、网络检测、历史和日志。PDF 带 Free 水印。 |
 | Pro | 32 位 Pro 激活码 | 全部功能，PDF／HTML 报告无水印 |
 | Enterprise | 32 位企业版激活码 | 当前与 Pro 相同，但使用独立权限集合，便于后续分别调整 |
 
@@ -76,7 +83,7 @@ DComEasy 是面向工业现场部署、调试和维护的 Windows OPC DA / DCOM 
 
 ## 下载与安装
 
-1. 前往 [Releases](https://github.com/Todayos/DComEasy-Releases/releases/latest) 下载官方安装包。
+1. 下载 [DComEasy-Setup-v2.1.1.exe](https://github.com/Todayos/DComEasy-Releases/releases/download/v2.1.1/DComEasy-Setup-v2.1.1.exe) 并在[对应版本页](https://github.com/Todayos/DComEasy-Releases/releases/tag/v2.1.1)核对 SHA-256。
 2. 以管理员身份运行安装程序。
 3. 从开始菜单启动 DComEasy，并按提示以管理员身份运行。
 
@@ -84,9 +91,7 @@ DComEasy 是面向工业现场部署、调试和维护的 Windows OPC DA / DCOM 
 
 安装包来自本仓库的 GitHub Releases。请勿从不明来源下载安装包，也不要只复制安装目录中的单个 EXE 文件。
 
-安装包及其对应的 SHA-256 校验值请查看[官方 Releases](https://github.com/Todayos/DComEasy-Releases/releases/latest)。
-
-公开 SHA-256 不会泄露源码、授权密钥或激活码生成方法，它只用于确认文件未损坏或被替换。SHA-256 本身不能独立证明发布者身份；如果安装包和校验值同时被替换，比较仍可能通过，因此请只从本仓库的正式 Release 下载。安装包重新构建后校验值会变化，应以对应 Release 公布的值为准。
+在下载目录打开 PowerShell，运行 `Get-FileHash .\DComEasy-Setup-v2.1.1.exe -Algorithm SHA256`。若结果与版本页不一致，请勿运行该文件。
 
 更详细的操作步骤见[使用指南](docs/usage.md)。
 

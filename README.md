@@ -7,12 +7,18 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Todayos/DComEasy-Releases/releases/latest"><strong>Download the latest release</strong></a>
-  · <a href="docs/usage.en.md">User guide</a>
+  <a href="https://github.com/Todayos/DComEasy-Releases/releases/download/v2.1.1/DComEasy-Setup-v2.1.1.exe"><strong>Download v2.1.1 for Windows</strong></a>
+  · <a href="RELEASE_NOTES-v2.1.1.en.md">Release notes</a>
+  <br>
+  <a href="docs/usage.en.md">User guide</a>
+  · <a href="docs/client-server.en.md">Client and server setup</a>
+  · <a href="docs/faq.en.md">FAQ</a>
   · <a href="https://github.com/Todayos/DComEasy-Releases/issues">Issue tracker</a>
 </p>
 
 DComEasy is a Windows OPC DA / DCOM configuration and diagnostic tool for industrial deployment, commissioning, and maintenance. It brings environment diagnostics, DCOM permission configuration, OPC DA connection testing, point monitoring, network checks, and diagnostic reports into one interface.
+
+**Using two PCs?** Enter the server’s IP on the client to test the connection and read tags. Check the OPC service, DCOM permissions and inbound rules on the server. [See which address to use on each PC](docs/client-server.en.md).
 
 > [!TIP]
 > **Fully offline**: DComEasy installation, licensing, and all local features work without an internet connection.
@@ -22,26 +28,27 @@ DComEasy is a Windows OPC DA / DCOM configuration and diagnostic tool for indust
 
 ## See it in action
 
-Start with diagnostics and licensing, configure the OPC user, test a connection and browse tags, then view multi-tag monitoring tasks and live trends. The demo uses sample data and contains no real account, activation code, or server information.
+Follow a local diagnosis and repair, check RPC connectivity, test an OPC DA connection, then explore trends and the sample table. The demo uses example data.
 
 <p align="center">
-  <img src="assets/quick-start-en-US.gif" alt="DComEasy quick-start demo: diagnostics, licensing, configuration, connection, monitoring tasks, and trends" width="960">
+  <img src="assets/quick-start-en-US.gif" alt="DComEasy diagnostics, network checks, connection testing and sample table" width="960">
 </p>
 
 ## Features
 
-- <img src="assets/icon-diagnosis.svg" width="20" height="20" alt=""> **Configuration diagnosis**: inspect local settings, the application user, DCOM role permissions, OPC components, and registration status.
-- <img src="assets/icon-users.svg" width="20" height="20" alt=""> **User management**: validate OPC credentials automatically, then create or delete a managed local account or clear credentials from one menu, without overwriting or resetting an existing user's password.
-- <img src="assets/icon-settings.svg" width="20" height="20" alt=""> **Configuration management**: adjust DCOM permissions, the default authentication level, and protocol order; preview changes independently, then apply them after confirmation.
-- <img src="assets/icon-settings.svg" width="20" height="20" alt=""> **Configuration templates**: Pro and Enterprise can export configuration and user credentials to an encrypted `.dc` file for review and application on another computer.
-- <img src="assets/icon-components.svg" width="20" height="20" alt=""> **Component deployment**: install or repair the OPC runtime environment as needed and ensure OPCEnum and the automation components are available.
-- <img src="assets/icon-connection.svg" width="20" height="20" alt=""> **Server discovery and connection testing**: discover registered OPC DA servers on this or a target host with the configured OPC user, or enter a ProgID / CLSID manually. See causes and next steps on failure; review network checks, stages, codes and original errors in connection history.
-- <img src="assets/icon-connection.svg" width="20" height="20" alt=""> **Browsing and monitoring**: expand branches on demand, query full ItemIDs, read once, or set individual and batch polling intervals; inspect values, quality, timestamps, and read errors. Boolean values display as `0/1`.
-- <img src="assets/icon-report.svg" width="20" height="20" alt=""> **Monitoring tasks**: create a task before adding tags, and refresh the task list to reconcile disk changes. Preview live trends without starting detection; after configuring a complete numeric trigger rule, collect tags in batches at one interval and archive event-window PDF and CSV reports.
-- <img src="assets/icon-report.svg" width="20" height="20" alt=""> **Connection history**: retain successful and failed attempts, restore recent target inputs after restart, and restore or delete records from the context menu without losing the scroll position. Passwords are excluded.
-- <img src="assets/icon-settings.svg" width="20" height="20" alt=""> **Network tools**: remote checks show target connectivity only; local checks also show local listeners and firewall rules. Add local inbound TCP / UDP port rules in batches.
-- <img src="assets/icon-report.svg" width="20" height="20" alt=""> **Diagnostic reports**: export PDF or HTML for troubleshooting, handover, and archiving.
-- <img src="assets/icon-language.svg" width="20" height="20" alt=""> **Bilingual interface**: switch between Simplified Chinese and English in the sidebar; the application remembers your selection.
+- <img src="assets/icon-diagnosis.svg" width="20" height="20" alt=""> **Diagnostics** Review the current account, basic settings, DCOM permissions and OPC components. Select a blue recommendation for step-by-step instructions.
+- <img src="assets/icon-users.svg" width="20" height="20" alt=""> **User management** Validate OPC credentials, create or remove managed local accounts and clear saved credentials. Existing passwords stay unchanged.
+- <img src="assets/icon-components.svg" width="20" height="20" alt=""> **Environment repairs** Select the fixes offered by the local diagnosis, such as repairing OPC components, starting OPCEnum, restoring the default protocol or registering automation DLLs.
+- <img src="assets/icon-settings.svg" width="20" height="20" alt=""> **Configuration** Adjust authentication, protocol priority and permissions. Preview the changes before applying them and follow the current step and elapsed time.
+- <img src="assets/icon-settings.svg" width="20" height="20" alt=""> **Configuration templates** Pro and Enterprise can save settings and credentials in an encrypted `.dc` file. Import fills a draft and leaves IP addresses and firewall rules unchanged.
+- <img src="assets/icon-connection.svg" width="20" height="20" alt=""> **Connection testing** Discover OPC DA servers or enter a ProgID or CLSID. Cancel a running test at any time. Browse nodes on success or see the cause, available error codes and next steps on failure.
+- <img src="assets/icon-report.svg" width="20" height="20" alt=""> **Connection history** Review successful, failed, timed-out and cancelled tests. Reuse connection parameters or delete an entry. History excludes passwords.
+- <img src="assets/icon-connection.svg" width="20" height="20" alt=""> **Nodes and live values** Search by full ItemID, read once or refresh several tags together. Inspect values, quality and server timestamps. Refreshing nodes preserves the watch list.
+- <img src="assets/icon-report.svg" width="20" height="20" alt=""> **Monitoring** Compare client sampling times, server timestamps and quality codes on live trends. Copy or export the sample table with one row per round and one column per tag. Triggered events include a PDF and a full CSV.
+- <img src="assets/icon-settings.svg" width="20" height="20" alt=""> **Network checks** Test Ping, TCP 135 and RPC separately. After validating the OPC user and specifying the server, check the current dynamic ports for OPCEnum and the OPC server. Cancel a check independently.
+- <img src="assets/icon-settings.svg" width="20" height="20" alt=""> **Local firewall** Scope inbound rules to a local IP and client IPv4 addresses, ranges or CIDR blocks. OPC rules follow dynamic RPC ports. Custom rules support single TCP or UDP ports and ranges.
+- <img src="assets/icon-report.svg" width="20" height="20" alt=""> **Diagnostic reports** Export the local conclusion, status counts, recommended repairs and detailed findings. Free includes a watermarked PDF. Pro and Enterprise offer a watermark-free PDF or a standalone HTML file.
+- <img src="assets/icon-language.svg" width="20" height="20" alt=""> **Interface languages** Switch between English and Simplified Chinese in the sidebar. Reports and CSV headers follow the interface language.
 
 ## Offline licensing
 
@@ -49,7 +56,7 @@ The client always uses offline licensing and does not require a website or an in
 
 | Edition | Activation | Current feature scope |
 |---|---|---|
-| Free | No code; the default client state | Diagnostics, user validation, change preview, basic OPC connection/browsing/single reads, network status checks, history, and logs; PDF reports include a Free watermark |
+| Free | No activation required | Diagnostics, user validation, change previews, OPC DA discovery, basic connection tests and browsing, single reads, network checks, history and logs. PDF reports include a Free watermark. |
 | Pro | 32-character Pro activation code | All features, with watermark-free PDF and HTML reports |
 | Enterprise | 32-character Enterprise activation code | Currently the same as Pro, but backed by a separate entitlement set for future differentiation |
 
@@ -76,7 +83,7 @@ Copy the **32-character activation code** from the right column. On the **Licens
 
 ## Download and installation
 
-1. Download the official installer from [Releases](https://github.com/Todayos/DComEasy-Releases/releases/latest).
+1. Download [DComEasy-Setup-v2.1.1.exe](https://github.com/Todayos/DComEasy-Releases/releases/download/v2.1.1/DComEasy-Setup-v2.1.1.exe) and compare its SHA-256 with the [release page](https://github.com/Todayos/DComEasy-Releases/releases/tag/v2.1.1).
 2. Run the installer as an administrator.
 3. Start DComEasy from the Start menu and run it with administrator privileges when prompted.
 
@@ -84,9 +91,7 @@ To install a newer release, close DComEasy and run the newer installer as an adm
 
 Use installers published through this repository's GitHub Releases. Do not download installers from unknown sources or copy only the application executable from an installation directory.
 
-Find the installer and its SHA-256 checksum on [official Releases](https://github.com/Todayos/DComEasy-Releases/releases/latest).
-
-Publishing a SHA-256 checksum does not expose source code, licensing keys, or the activation-code generation method. It only helps confirm that a file was not damaged or replaced. A checksum alone does not authenticate the publisher: if both the installer and published checksum are replaced, the comparison can still pass. Download only from this repository's official Releases. Rebuilding an installer changes its checksum, so use the value published for the corresponding release.
+Open PowerShell in the download folder and run `Get-FileHash .\DComEasy-Setup-v2.1.1.exe -Algorithm SHA256`. If the result differs from the release page, do not run the installer.
 
 See the [user guide](docs/usage.en.md) for detailed instructions.
 

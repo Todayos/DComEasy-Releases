@@ -7,12 +7,18 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Todayos/DComEasy-Releases/releases/latest"><strong>最新版をダウンロード</strong></a>
-  · <a href="docs/usage.en.md">ユーザーガイド（英語）</a>
+  <a href="https://github.com/Todayos/DComEasy-Releases/releases/download/v2.1.1/DComEasy-Setup-v2.1.1.exe"><strong>v2.1.1 オフラインインストーラー</strong></a>
+  · <a href="RELEASE_NOTES-v2.1.1.en.md">リリースノート（英語）</a>
+  <br>
+  <a href="docs/usage.en.md">ユーザーガイド（英語）</a>
+  · <a href="docs/client-server.en.md">クライアントとサーバーの設定（英語）</a>
+  · <a href="docs/faq.en.md">よくある質問（英語）</a>
   · <a href="https://github.com/Todayos/DComEasy-Releases/issues">不具合報告・お問い合わせ</a>
 </p>
 
 DComEasy は、産業現場での導入、試運転、保守に向けた Windows 用の OPC DA / DCOM 設定・診断ツールです。環境診断、DCOM アクセス権限の設定、OPC DA 接続テスト、タグの監視、ネットワークチェック、診断レポートの作成を、ひとつの画面で行えます。
+
+**2 台の PC で使う場合**、クライアント側でサーバーの IP アドレスを入力し、接続と読み取りをテストします。OPC サービス、DCOM 権限、受信規則はサーバー側で確認します。[設定例と手順（英語）](docs/client-server.en.md)
 
 > [!TIP]
 > **完全オフライン対応**：DComEasy のインストール、ライセンス認証、およびすべてのローカル機能は、インターネット接続なしで利用できます。
@@ -22,26 +28,27 @@ DComEasy は、産業現場での導入、試運転、保守に向けた Windows
 
 ## 動作デモ
 
-診断とライセンスの確認から始め、OPC ユーザーの設定、接続テスト、タグの参照を行い、複数タグの監視タスクとリアルタイムトレンドを確認します。デモは英語版の画面とサンプルデータを使用しており、実際のアカウント、アクティベーションコード、サーバー情報は含まれていません。
+ローカル環境の診断と修復、RPC 通信の確認、OPC DA サーバーへの接続、トレンドとサンプル一覧の確認までを紹介します。英語版の画面とサンプルデータを使用しています。
 
 <p align="center">
-  <img src="assets/quick-start-en-US.gif" alt="DComEasy の操作デモ：診断、ライセンス、設定、接続、監視タスク、トレンド（英語版）" width="960">
+  <img src="assets/quick-start-en-US.gif" alt="DComEasy の診断、ネットワークの確認、接続テスト、サンプル一覧" width="960">
 </p>
 
 ## 主な機能
 
-- <img src="assets/icon-diagnosis.svg" width="20" height="20" alt=""> **設定診断**：ローカル設定、アプリケーションの実行ユーザー、DCOM ロールのアクセス権限、OPC コンポーネントとその登録状態を確認できます。
-- <img src="assets/icon-users.svg" width="20" height="20" alt=""> **ユーザー管理**：OPC 認証情報を自動的に検証し、ひとつのメニューから管理対象のローカルアカウントの作成・削除や認証情報の消去を行えます。既存ユーザーのパスワードを上書きしたり、リセットしたりすることはありません。
-- <img src="assets/icon-settings.svg" width="20" height="20" alt=""> **設定管理**：DCOM アクセス権限、既定の認証レベル、プロトコルの順序を調整できます。変更内容のプレビューを個別に実行し、確認後に適用できます。
-- <img src="assets/icon-settings.svg" width="20" height="20" alt=""> **設定テンプレート**：Pro と Enterprise では、設定とユーザー認証情報を暗号化された `.dc` ファイルにエクスポートし、別のコンピューターで内容を確認して適用できます。
-- <img src="assets/icon-components.svg" width="20" height="20" alt=""> **コンポーネントの導入**：必要に応じて OPC ランタイム環境をインストールまたは修復し、OPCEnum とオートメーションコンポーネントを利用可能にします。
-- <img src="assets/icon-connection.svg" width="20" height="20" alt=""> **サーバー検出と接続テスト**：設定した OPC ユーザーで、ローカルまたは接続先ホストに登録された OPC DA サーバーを検出できます。ProgID / CLSID の手動入力にも対応しています。失敗時には原因と対処方法を表示し、ネットワークチェックの結果、失敗した段階、エラーコード、元のエラーを接続履歴で確認できます。
-- <img src="assets/icon-connection.svg" width="20" height="20" alt=""> **タグの参照と監視**：必要に応じて階層を展開し、完全な ItemID で検索できます。単発の読み取りや、個別・一括での更新間隔の設定に対応し、値、品質、タイムスタンプ、読み取りエラーを確認できます。ブール値は `0/1` で表示されます。
-- <img src="assets/icon-report.svg" width="20" height="20" alt=""> **監視タスク**：空のタスクを作成してからタグを追加できます。タスク一覧を更新すると、ディスク上の変更が反映されます。監視を開始せずにリアルタイムトレンドを確認でき、数値のトリガールールをすべて設定した後は、共通の周期でタグを一括収集し、イベント対象期間の PDF・CSV レポートを自動保存できます。
-- <img src="assets/icon-report.svg" width="20" height="20" alt=""> **接続履歴**：成功・失敗の記録を保存し、再起動後に直近の接続先情報を復元します。右クリックメニューから接続情報の再入力や記録の削除を行え、削除後もスクロール位置を保持します。パスワードは保存しません。
-- <img src="assets/icon-settings.svg" width="20" height="20" alt=""> **ネットワークツール**：リモートチェックでは接続先への疎通状況を表示します。ローカルチェックでは、ローカルの待ち受けポートとファイアウォール規則も確認できます。ローカルの TCP / UDP 受信ポート規則を一括追加できます。
-- <img src="assets/icon-report.svg" width="20" height="20" alt=""> **診断レポート**：トラブルシューティング、引き継ぎ、記録保管に利用できる PDF または HTML を出力します。
-- <img src="assets/icon-language.svg" width="20" height="20" alt=""> **2 言語のユーザーインターフェース**：サイドバーで簡体字中国語と英語を切り替えられ、選択した言語は保存されます。
+- <img src="assets/icon-diagnosis.svg" width="20" height="20" alt=""> **構成診断** 実行ユーザー、基本設定、DCOM 権限、OPC コンポーネントの状態を確認できます。青字の提案を選択すると対処手順が開きます。
+- <img src="assets/icon-users.svg" width="20" height="20" alt=""> **ユーザー管理** OPC 資格情報の検証、管理対象のローカルアカウントの作成・削除、保存した資格情報の消去に対応します。既存のパスワードは変更しません。
+- <img src="assets/icon-components.svg" width="20" height="20" alt=""> **環境の修復** 診断結果に応じて、OPC コンポーネントの修復、OPCEnum の起動、既定のプロトコルの復元、DLL の登録を個別に選択できます。
+- <img src="assets/icon-settings.svg" width="20" height="20" alt=""> **設定の適用** 認証レベル、プロトコルの優先順位、権限の変更をプレビューできます。適用中は進行状況と経過時間を表示します。
+- <img src="assets/icon-settings.svg" width="20" height="20" alt=""> **構成テンプレート** Pro と Enterprise では設定と資格情報を暗号化した `.dc` ファイルに保存できます。インポートは下書きに反映され、IP アドレスやファイアウォール規則は変更されません。
+- <img src="assets/icon-connection.svg" width="20" height="20" alt=""> **接続テスト** OPC DA サーバーを検索するか、ProgID または CLSID を入力します。テストは途中でキャンセルできます。成功時はノードを表示し、失敗時は原因やエラーコード、対処方法を表示します。
+- <img src="assets/icon-report.svg" width="20" height="20" alt=""> **接続履歴** 成功、失敗、タイムアウト、キャンセルの履歴を確認し、接続先の再利用や履歴の削除ができます。パスワードは履歴に保存されません。
+- <img src="assets/icon-connection.svg" width="20" height="20" alt=""> **ノードの参照と監視** 完全な ItemID での検索、単発の読み取り、複数タグの一括更新に対応します。ノードを更新しても監視リストは維持されます。
+- <img src="assets/icon-report.svg" width="20" height="20" alt=""> **監視タスク** トレンドで収集時刻、サーバー時刻、品質コードを比較できます。サンプル一覧は収集時刻ごとに 1 行、タグごとに 1 列で、コピーと CSV 出力に対応します。イベント発生時には PDF と詳細 CSV を保存します。
+- <img src="assets/icon-settings.svg" width="20" height="20" alt=""> **ネットワーク診断** Ping、TCP 135、RPC を個別に確認します。OPC ユーザーを検証してサーバーを指定すると、OPCEnum と OPC サーバーの動的ポートも確認できます。診断は個別にキャンセルできます。
+- <img src="assets/icon-settings.svg" width="20" height="20" alt=""> **ローカルファイアウォール** ローカル IP とクライアントの IPv4 アドレス、範囲、CIDR で受信規則を管理します。OPC 用の規則は動的 RPC ポートに対応します。TCP、UDP のポート範囲も指定できます。
+- <img src="assets/icon-report.svg" width="20" height="20" alt=""> **診断レポート** 診断結果、集計、修復の提案、検査の詳細を出力します。Free では透かし付き PDF、Pro と Enterprise では透かしなしの PDF または単体で閲覧できる HTML を利用できます。
+- <img src="assets/icon-language.svg" width="20" height="20" alt=""> **表示言語** サイドバーで簡体字中国語と英語を切り替えられます。レポートと CSV の見出しにも反映されます。
 
 ## オフラインライセンス認証
 
@@ -49,7 +56,7 @@ DComEasy は、産業現場での導入、試運転、保守に向けた Windows
 
 | エディション | 認証要件 | 現在利用できる機能 |
 |---|---|---|
-| Free | コード不要。クライアントの初期状態 | 診断、ユーザー検証、変更内容のプレビュー、基本的な OPC 接続・参照・単一タグの読み取り、ネットワーク状態の確認、履歴、ログ。PDF レポートには Free の透かしが入ります |
+| Free | コード不要 | 診断、ユーザー検証、変更のプレビュー、OPC DA サーバーの検索、基本的な接続と参照、単発の読み取り、ネットワーク診断、履歴、ログ。PDF には Free の透かしが入ります。 |
 | Pro | 32 文字の Pro アクティベーションコード | すべての機能。PDF・HTML レポートは透かしなし |
 | Enterprise | 32 文字の Enterprise アクティベーションコード | 現在は Pro と同等。将来個別に調整できるよう、権限は別途管理されます |
 
@@ -76,7 +83,7 @@ DComEasy は、産業現場での導入、試運転、保守に向けた Windows
 
 ## ダウンロードとインストール
 
-1. [Releases](https://github.com/Todayos/DComEasy-Releases/releases/latest) から公式インストーラーをダウンロードします。
+1. [DComEasy-Setup-v2.1.1.exe](https://github.com/Todayos/DComEasy-Releases/releases/download/v2.1.1/DComEasy-Setup-v2.1.1.exe) をダウンロードし、[リリースページ](https://github.com/Todayos/DComEasy-Releases/releases/tag/v2.1.1) の SHA-256 と照合します。
 2. インストーラーを管理者として実行します。
 3. スタートメニューから DComEasy を起動し、案内に従って管理者権限で実行します。
 
@@ -84,9 +91,7 @@ DComEasy は、産業現場での導入、試運転、保守に向けた Windows
 
 このリポジトリの GitHub Releases で公開されたインストーラーを使用してください。出所不明のインストーラーをダウンロードしたり、インストールフォルダー内の実行ファイルだけをコピーしたりしないでください。
 
-インストーラーと対応する SHA-256 チェックサムは、[公式 Releases](https://github.com/Todayos/DComEasy-Releases/releases/latest) で確認できます。
-
-SHA-256 チェックサムを公開しても、ソースコード、ライセンスキー、アクティベーションコードの生成方法が漏れることはありません。チェックサムは、ファイルの破損や差し替えの有無を確認するためのものです。チェックサムだけでは発行元の身元を証明できません。インストーラーと公開されたチェックサムの両方が差し替えられた場合、比較に成功する可能性があります。このリポジトリの公式 Release からのみダウンロードしてください。インストーラーを再ビルドするとチェックサムも変わるため、対応する Release に掲載された値を使用してください。
+ダウンロード先のフォルダーで PowerShell を開き、`Get-FileHash .\DComEasy-Setup-v2.1.1.exe -Algorithm SHA256` を実行します。値が一致しない場合はインストーラーを実行しないでください。
 
 詳しい操作方法は、[ユーザーガイド（英語）](docs/usage.en.md)を参照してください。
 
