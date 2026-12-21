@@ -8,8 +8,9 @@
 
 <p align="center">
   <a href="https://lifangti.chat/dcomeasy/"><strong>DComEasy official website</strong></a>
-  · <a href="https://github.com/Todayos/DComEasy-Releases/releases/download/v2.1.1/DComEasy-Setup-v2.1.1.exe"><strong>Download v2.1.1 for Windows</strong></a>
-  · <a href="RELEASE_NOTES-v2.1.1.en.md">Release notes</a>
+  · <a href="https://lifangti.chat/dcomeasy/download/windows">Official download</a>
+  · <a href="https://github.com/Todayos/DComEasy-Releases/releases/download/v2.1.2/DComEasy-Setup-v2.1.2.exe"><strong>GitHub download · v2.1.2</strong></a>
+  · <a href="RELEASE_NOTES-v2.1.2.en.md">Release notes</a>
   <br>
   <a href="docs/usage.en.md">User guide</a>
   · <a href="docs/client-server.en.md">Client and server setup</a>
@@ -26,7 +27,7 @@ DComEasy is a Windows OPC DA / DCOM configuration and diagnostic tool for indust
 
 ## Security, privacy, and offline use
 
-> **Developer statement for DComEasy 2.1.1**
+> **Developer statement for DComEasy 2.1.2**
 >
 > We have not added any backdoors or hidden administrator accounts to DComEasy. The application gives us no way to control your PC remotely. The application contains no advertising, user tracking, or telemetry. It does not automatically send us OPC credentials, device information, system settings, logs, or collected data.
 
@@ -97,7 +98,7 @@ Copy the **32-character activation code** from the right column. On the **Licens
 
 ## Download and installation
 
-1. Download [DComEasy-Setup-v2.1.1.exe](https://github.com/Todayos/DComEasy-Releases/releases/download/v2.1.1/DComEasy-Setup-v2.1.1.exe) and compare its SHA-256 with the [release page](https://github.com/Todayos/DComEasy-Releases/releases/tag/v2.1.1).
+1. Download [DComEasy-Setup-v2.1.2.exe](https://github.com/Todayos/DComEasy-Releases/releases/download/v2.1.2/DComEasy-Setup-v2.1.2.exe) and compare its SHA-256 with the [release page](https://github.com/Todayos/DComEasy-Releases/releases/tag/v2.1.2).
 2. Run the installer as an administrator.
 3. Start DComEasy from the Start menu and run it with administrator privileges when prompted.
 
@@ -105,9 +106,9 @@ To install a newer release, close DComEasy and run the newer installer as an adm
 
 Use installers published through this repository's GitHub Releases. Do not download installers from unknown sources or copy only the application executable from an installation directory.
 
-The 2.1.1 installer is unsigned. Use the SHA-256 in the [release notes](RELEASE_NOTES-v2.1.1.en.md) to check file integrity. The hash alone cannot verify the publisher’s identity.
+The 2.1.2 installer is unsigned. Use the SHA-256 in the [release notes](RELEASE_NOTES-v2.1.2.en.md) to check file integrity. The hash alone cannot verify the publisher’s identity.
 
-Open PowerShell in the download folder and run `Get-FileHash .\DComEasy-Setup-v2.1.1.exe -Algorithm SHA256`. If the result differs from the release page, do not run the installer.
+Open PowerShell in the download folder and run `Get-FileHash .\DComEasy-Setup-v2.1.2.exe -Algorithm SHA256`. If the result differs from the release page, do not run the installer.
 
 See the [user guide](docs/usage.en.md) for detailed instructions.
 

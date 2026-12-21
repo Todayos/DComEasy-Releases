@@ -8,8 +8,9 @@
 
 <p align="center">
   <a href="https://lifangti.chat/dcomeasy/zh.html"><strong>DComEasy 官网</strong></a>
-  · <a href="https://github.com/Todayos/DComEasy-Releases/releases/download/v2.1.1/DComEasy-Setup-v2.1.1.exe"><strong>下载 v2.1.1 离线安装包</strong></a>
-  · <a href="RELEASE_NOTES-v2.1.1.en.md">版本说明（英文）</a>
+  · <a href="https://lifangti.chat/dcomeasy/download/windows">官网下载</a>
+  · <a href="https://github.com/Todayos/DComEasy-Releases/releases/download/v2.1.2/DComEasy-Setup-v2.1.2.exe"><strong>GitHub 下载 · v2.1.2</strong></a>
+  · <a href="RELEASE_NOTES-v2.1.2.en.md">版本说明（英文）</a>
   <br>
   <a href="docs/usage.md">使用指南</a>
   · <a href="docs/client-server.md">客户端与服务端双机指南</a>
@@ -26,7 +27,7 @@ DComEasy 是面向工业现场部署、调试和维护的 Windows OPC DA / DCOM 
 
 ## 安全、隐私与离线使用
 
-> **开发者声明 · DComEasy 2.1.1**
+> **开发者声明 · DComEasy 2.1.2**
 >
 > 我们没有在 DComEasy 中设置后门、隐藏管理账户或供开发者远程控制现场电脑的通道。软件不含广告、用户行为追踪或遥测功能，也不会自动向开发者上传 OPC 凭据、设备信息、系统配置、日志或采集数据。
 
@@ -97,7 +98,7 @@ DComEasy 是面向工业现场部署、调试和维护的 Windows OPC DA / DCOM 
 
 ## 下载与安装
 
-1. 下载 [DComEasy-Setup-v2.1.1.exe](https://github.com/Todayos/DComEasy-Releases/releases/download/v2.1.1/DComEasy-Setup-v2.1.1.exe) 并在[对应版本页](https://github.com/Todayos/DComEasy-Releases/releases/tag/v2.1.1)核对 SHA-256。
+1. 下载 [DComEasy-Setup-v2.1.2.exe](https://github.com/Todayos/DComEasy-Releases/releases/download/v2.1.2/DComEasy-Setup-v2.1.2.exe) 并在[对应版本页](https://github.com/Todayos/DComEasy-Releases/releases/tag/v2.1.2)核对 SHA-256。
 2. 以管理员身份运行安装程序。
 3. 从开始菜单启动 DComEasy，并按提示以管理员身份运行。
 
@@ -105,9 +106,9 @@ DComEasy 是面向工业现场部署、调试和维护的 Windows OPC DA / DCOM 
 
 安装包来自本仓库的 GitHub Releases。请勿从不明来源下载安装包，也不要只复制安装目录中的单个 EXE 文件。
 
-2.1.1 安装包未使用 Windows 代码签名。核对[版本说明](RELEASE_NOTES-v2.1.1.en.md)中的 SHA-256 可检查文件是否与发布记录一致，无法单独验证发布者身份。
+2.1.2 安装包未使用 Windows 代码签名。核对[版本说明](RELEASE_NOTES-v2.1.2.en.md)中的 SHA-256 可检查文件是否与发布记录一致，无法单独验证发布者身份。
 
-在下载目录打开 PowerShell，运行 `Get-FileHash .\DComEasy-Setup-v2.1.1.exe -Algorithm SHA256`。若结果与版本页不一致，请勿运行该文件。
+在下载目录打开 PowerShell，运行 `Get-FileHash .\DComEasy-Setup-v2.1.2.exe -Algorithm SHA256`。若结果与版本页不一致，请勿运行该文件。
 
 更详细的操作步骤见[使用指南](docs/usage.md)。
 

@@ -7,8 +7,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Todayos/DComEasy-Releases/releases/download/v2.1.1/DComEasy-Setup-v2.1.1.exe"><strong>v2.1.1 オフラインインストーラー</strong></a>
-  · <a href="RELEASE_NOTES-v2.1.1.en.md">リリースノート（英語）</a>
+  <a href="https://lifangti.chat/dcomeasy/"><strong>DComEasy 公式サイト（英語）</strong></a>
+  · <a href="https://lifangti.chat/dcomeasy/download/windows">公式サイトからダウンロード</a>
+  · <a href="https://github.com/Todayos/DComEasy-Releases/releases/download/v2.1.2/DComEasy-Setup-v2.1.2.exe"><strong>GitHub からダウンロード · v2.1.2</strong></a>
+  · <a href="RELEASE_NOTES-v2.1.2.en.md">リリースノート（英語）</a>
   <br>
   <a href="docs/usage.en.md">ユーザーガイド（英語）</a>
   · <a href="docs/client-server.en.md">クライアントとサーバーの設定（英語）</a>
@@ -25,7 +27,7 @@ DComEasy は、産業現場での導入、試運転、保守に向けた Windows
 
 ## セキュリティ、プライバシー、オフライン利用
 
-> **開発者からの声明 · DComEasy 2.1.1**
+> **開発者からの声明 · DComEasy 2.1.2**
 >
 > DComEasy には、バックドア、隠し管理者アカウント、開発者が現場の PC を遠隔操作するための仕組みを設けていません。広告、ユーザー行動の追跡、テレメトリの機能はありません。OPC の資格情報、機器情報、システム設定、ログ、収集データを開発者に自動送信することもありません。
 
@@ -96,7 +98,7 @@ DComEasy は、産業現場での導入、試運転、保守に向けた Windows
 
 ## ダウンロードとインストール
 
-1. [DComEasy-Setup-v2.1.1.exe](https://github.com/Todayos/DComEasy-Releases/releases/download/v2.1.1/DComEasy-Setup-v2.1.1.exe) をダウンロードし、[リリースページ](https://github.com/Todayos/DComEasy-Releases/releases/tag/v2.1.1) の SHA-256 と照合します。
+1. [DComEasy-Setup-v2.1.2.exe](https://github.com/Todayos/DComEasy-Releases/releases/download/v2.1.2/DComEasy-Setup-v2.1.2.exe) をダウンロードし、[リリースページ](https://github.com/Todayos/DComEasy-Releases/releases/tag/v2.1.2) の SHA-256 と照合します。
 2. インストーラーを管理者として実行します。
 3. スタートメニューから DComEasy を起動し、案内に従って管理者権限で実行します。
 
@@ -104,9 +106,9 @@ DComEasy は、産業現場での導入、試運転、保守に向けた Windows
 
 このリポジトリの GitHub Releases で公開されたインストーラーを使用してください。出所不明のインストーラーをダウンロードしたり、インストールフォルダー内の実行ファイルだけをコピーしたりしないでください。
 
-2.1.1 のインストーラーには Windows のコード署名が付いていません。[リリースノート](RELEASE_NOTES-v2.1.1.en.md)の SHA-256 と照合してファイルの一致を確認できます。ハッシュ値だけでは発行元の身元を確認できません。
+2.1.2 のインストーラーには Windows のコード署名が付いていません。[リリースノート](RELEASE_NOTES-v2.1.2.en.md)の SHA-256 と照合してファイルの一致を確認できます。ハッシュ値だけでは発行元の身元を確認できません。
 
-ダウンロード先のフォルダーで PowerShell を開き、`Get-FileHash .\DComEasy-Setup-v2.1.1.exe -Algorithm SHA256` を実行します。値が一致しない場合はインストーラーを実行しないでください。
+ダウンロード先のフォルダーで PowerShell を開き、`Get-FileHash .\DComEasy-Setup-v2.1.2.exe -Algorithm SHA256` を実行します。値が一致しない場合はインストーラーを実行しないでください。
 
 詳しい操作方法は、[ユーザーガイド（英語）](docs/usage.en.md)を参照してください。
 
