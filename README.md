@@ -7,7 +7,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Todayos/DComEasy-Releases/releases/download/v2.1.1/DComEasy-Setup-v2.1.1.exe"><strong>Download v2.1.1 for Windows</strong></a>
+  <a href="https://lifangti.chat/dcomeasy/"><strong>DComEasy official website</strong></a>
+  · <a href="https://github.com/Todayos/DComEasy-Releases/releases/download/v2.1.1/DComEasy-Setup-v2.1.1.exe"><strong>Download v2.1.1 for Windows</strong></a>
   · <a href="RELEASE_NOTES-v2.1.1.en.md">Release notes</a>
   <br>
   <a href="docs/usage.en.md">User guide</a>

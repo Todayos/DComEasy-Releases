@@ -7,7 +7,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Todayos/DComEasy-Releases/releases/download/v2.1.1/DComEasy-Setup-v2.1.1.exe"><strong>下载 v2.1.1 离线安装包</strong></a>
+  <a href="https://lifangti.chat/dcomeasy/zh.html"><strong>DComEasy 官网</strong></a>
+  · <a href="https://github.com/Todayos/DComEasy-Releases/releases/download/v2.1.1/DComEasy-Setup-v2.1.1.exe"><strong>下载 v2.1.1 离线安装包</strong></a>
   · <a href="RELEASE_NOTES-v2.1.1.en.md">版本说明（英文）</a>
   <br>
   <a href="docs/usage.md">使用指南</a>
